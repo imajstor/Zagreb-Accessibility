@@ -1,0 +1,8 @@
+{
+  "name": "Izohrone Zagreb",
+  "description": "Interaktivna karta prostorne dostupnosti i vremena putovanja u Zagrebu za pješačenje, bicikl, javni prijevoz (GTFS) i osobna vozila.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
